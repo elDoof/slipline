@@ -75,8 +75,9 @@ and rings by the roadside start duels, races and challenges on the spot (R3 or F
 
 Drift Attack (two minutes), Drift Zones (three stars), Time Trial (races your best lap
 as a ghost), Tandem (follow a drifting partner closely) and 34 Challenges. Weather, time of day, and how much traffic there is in Free Drive, are set on the map
-screen. The pause menu has a replay of the last 40 seconds and a photo mode; pictures are saved in
-the folder `photos` beside your saves.
+screen. The pause menu has a replay of the last 40 seconds and a photo mode with lens, light, filters
+and picture formats, which also opens from the replay; pictures are saved in the folder `photos`
+beside your saves.
 
 ## Engine sound
 
